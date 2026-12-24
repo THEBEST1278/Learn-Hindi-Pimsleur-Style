@@ -12,9 +12,9 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 |---|---|---|---|---|
 | `862f1dd022` | नमस्ते! | namaste! | hello; goodbye |  |
 | `992c142226` | नमस्कार! | namaskaar! | hello (more formal) |  |
-| `cdd0a414c0` | मेरा नाम प्रिया है। | meraa naam priyaa hai. | my name is {Rahul/Priya} |  |
-| `0d44949965` | प्रिया है। | priyaa hai. | part of: my name is {Rahul/Priya} |  |
-| `59b35aa1ff` | है | hai | example in the note for: my name is {Rahul/Priya} |  |
+| `cdd0a414c0` | मेरा नाम प्रिया है। | meraa naam priyaa hai. | my name is Priya |  |
+| `0d44949965` | प्रिया है। | priyaa hai. | part of: my name is Priya |  |
+| `59b35aa1ff` | है | hai | example in the note for: my name is Priya |  |
 | `813eeed13a` | आपका नाम क्या है? | aapkaa naam kyaa hai? | what's your name? (politely) |  |
 | `e7fd3bd2b5` | क्या है? | kyaa hai? | part of: what's your name? (politely) |  |
 | `d847faec78` | नाम क्या है? | naam kyaa hai? | part of: what's your name? (politely) |  |
@@ -42,8 +42,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `acf4de532d` | कोई बात नहीं। | koee baat naheeⁿ. | you're welcome; never mind |  |
 | `1da1c1f4ae` | फिर मिलेंगे! | phir milenge! | see you again! |  |
 | `bc9f40a106` | शुभ रात्रि। | shubh raatri. | good night |  |
-| `5f7a15b98b` | नमस्ते! मेरा नाम प्रिया है। आपका नाम क्या है? | namaste! meraa naam priyaa hai. aapkaa naam kyaa hai? | conversation: Hello! My name is {Rahul/Priya}. What's your name? |  |
-| `946222cb30` | मेरा नाम नेहा है। आपसे मिलकर ख़ुशी हुई। | meraa naam nehaa hai. aapse milkar khushee huee. | conversation: My name is {Amit/Neha}. Nice to meet you. |  |
+| `5f7a15b98b` | नमस्ते! मेरा नाम प्रिया है। आपका नाम क्या है? | namaste! meraa naam priyaa hai. aapkaa naam kyaa hai? | conversation: Hello! My name is Priya. What's your name? |  |
+| `946222cb30` | मेरा नाम नेहा है। आपसे मिलकर ख़ुशी हुई। | meraa naam nehaa hai. aapse milkar khushee huee. | conversation: My name is Neha. Nice to meet you. |  |
 | `244bdbbb4d` | मैं ठीक हूँ, शुक्रिया। और आप? | maiⁿ Theek hooⁿ, shukriyaa. aur aap? | conversation: I'm fine, thank you. And you? |  |
 | `845c62165b` | मैं भी ठीक हूँ। फिर मिलेंगे! | maiⁿ bhee Theek hooⁿ. phir milenge! | conversation: I'm fine too. See you again! |  |
 
@@ -626,7 +626,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `c5a7ee758e` | चलो, बाय! | chalo, baay! | OK, bye! |  |
 | `333ac988d3` | हैलो! क्या मैं अमित से बात कर सकती हूँ? | hailo! kyaa maiⁿ amit se baat kar saktee hooⁿ? | conversation: Hello! Can I speak to Amit? |  |
 | `ec37d27106` | वह अभी घर पर नहीं है। कौन बोल रहा है? | voh abhee ghar par naheeⁿ hai. kaun bol rahaa hai? | conversation: He isn't at home right now. Who's speaking? |  |
-| `c8362033be` | मैं प्रिया हूँ। | maiⁿ priyaa hooⁿ. | conversation: It's {Rahul/Priya}. |  |
+| `c8362033be` | मैं प्रिया हूँ। | maiⁿ priyaa hooⁿ. | conversation: It's Priya. |  |
 | `d1f6d92a27` | आवाज़ नहीं आ रही। ज़ोर से बोलिए! | aavaaz naheeⁿ aa rahee. zor se bolie! | conversation: I can't hear you. Speak louder, please! |  |
 | `f75dc4229e` | कोई बात नहीं, मैं बाद में फ़ोन करूँगी। | koee baat naheeⁿ, maiⁿ baad meⁿ fon karooⁿgee. | conversation: Never mind, I'll call later. |  |
 | `5c319c0e10` | ठीक है। बाय! | Theek hai. baay! | conversation: All right. Bye! |  |
