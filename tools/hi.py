@@ -22,3 +22,17 @@ def word_key(text, start, end):
     """The key of a word's own recording and meaning, as app/lang.js: wordKey makes it."""
     w = unicodedata.normalize('NFD', text[start:end])
     return re.sub(f'[^{LETTERS}]', '', w).strip('-')
+
+
+# Words the voices (Madhur and Swara, hi-IN) say in the careful, written way: they are given the spelling of the way
+# people say them. Only the voices get these; the screen shows the normal spelling.
+SAY = {unicodedata.normalize('NFD', k): v for k, v in {
+    'यह': 'ये',  # yeh (was: yah)
+    'वह': 'वो',  # voh (was: vah)
+    'ज़': 'ज़ा',  # the letter za (was: ja)
+}.items()}
+
+
+def tts(text):
+    """What the voices are given: the same words in the same order, those in SAY spelled as they are said."""
+    return WORD_RE.sub(lambda m: SAY.get(unicodedata.normalize('NFD', m.group(0)), m.group(0)), text)

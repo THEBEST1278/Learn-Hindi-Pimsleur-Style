@@ -2824,4 +2824,4 @@ window.AUDIO = {
  "हो।": "4d89e97d78"
 };
 // Every file the offline download fetches, both voices, in bytes.
-window.AUDIO_BYTES = 89989776;
+window.AUDIO_BYTES = 89922672;

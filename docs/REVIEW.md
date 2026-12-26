@@ -55,3 +55,8 @@ These are the phrases the author is least sure of:
 | `psalm` | Psalm 23:1–2 from the old Hindi Bible (Hindi O.V.): the wording was written from memory, so please check it against a printed Bible. Is this the version people read, and is it free to quote? If not, use another public-domain wording. |
 | the guide | *a* before *h* said *e* (*रहता* → *rehtaa*, *पहले* → *pehle*, but *कहाँ* → *kahaaⁿ*): is that how you would teach it? And *ⁿ* for a nasal vowel, *aa* / *ee* / *oo* for long vowels, capitals for the curled-back sounds? |
 | the guide | The silent *a*: any word where the guide drops an *a* that people say, or keeps one they drop? |
+
+## Spellings for the voices
+
+The voices read यह and वह the careful way, *yah* and *vah*. They are given ये and वो, so that they say *yeh* and *voh*, as
+people do; the screen keeps the normal spelling. The list is `SAY` in [tools/hi.py](../tools/hi.py).
